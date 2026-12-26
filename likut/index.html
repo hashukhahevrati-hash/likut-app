@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="he" dir="rtl"><!-- likut lohamei v152 cluster cell symmetry like Yagur v151 -->
+<html lang="he" dir="rtl"><!-- likut lohamei v153 cluster header visible -->
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
@@ -1903,4 +1903,20 @@ function wC(t){const{stl:e,tab:n,byStl:r,orders:s,pick:i,ord:o,pending:l,me:c,go
 .cell .nil{grid-column:1/-1}
 }
 </style>
-<script>setTimeout(function(){var r=document.getElementById("root");if(r&&r.textContent.indexOf("טוען")>-1){r.innerHTML='<div style="padding:40px 20px;text-align:center;font-family:sans-serif"><p>הטעינה נתקעה. נסו לרענן, ואם פתחתם מוואטסאפ נסו לפתוח בדפדפן.</p><button onclick="location.reload()" style="padding:12px 28px;font-size:17px;border-radius:10px;border:0;background:#14532d;color:#fff">רענון</button></div>'}},9000);</script></body></html>
+<script>setTimeout(function(){var r=document.getElementById("root");if(r&&r.textContent.indexOf("טוען")>-1){r.innerHTML='<div style="padding:40px 20px;text-align:center;font-family:sans-serif"><p>הטעינה נתקעה. נסו לרענן, ואם פתחתם מוואטסאפ נסו לפתוח בדפדפן.</p><button onclick="location.reload()" style="padding:12px 28px;font-size:17px;border-radius:10px;border:0;background:#14532d;color:#fff">רענון</button></div>'}},9000);</script><style>
+/* v153 cluster header visible: table starts below the actual top bar height, both orientations */
+.top .ttl{min-width:0}
+.top small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dist{top:calc(var(--toph,60px) + 4px)}
+</style>
+<script>/* v153: measure top bar height so cluster table header is never covered */
+(function(){var cur=null,ro=null,pend=false;
+function measure(){pend=false;var t=document.querySelector(".top");if(!t)return;
+var h=Math.ceil(t.getBoundingClientRect().height);
+if(h>0)document.documentElement.style.setProperty("--toph",h+"px");
+if(t!==cur){cur=t;if(ro)ro.disconnect();if(window.ResizeObserver){ro=new ResizeObserver(queue);ro.observe(t);}}}
+function queue(){if(pend)return;pend=true;requestAnimationFrame(measure);}
+new MutationObserver(queue).observe(document.documentElement,{childList:true,subtree:true});
+window.addEventListener("resize",queue);
+window.addEventListener("orientationchange",function(){setTimeout(queue,60);});
+queue();})();</script></body></html>
