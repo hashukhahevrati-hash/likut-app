@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="he" dir="rtl"><!-- likut lohamei v150 display reverted to pre-v149 -->
+<html lang="he" dir="rtl"><!-- likut lohamei v152 cluster cell symmetry like Yagur v151 -->
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
@@ -1887,5 +1887,20 @@ function wC(t){const{stl:e,tab:n,byStl:r,orders:s,pick:i,ord:o,pending:l,me:c,go
 .donepop{background:#fff;border-radius:18px;padding:26px 22px;max-width:420px;text-align:center;font-size:1.1em;line-height:1.55}
 .donepop h2{margin:0 0 12px}
 @media (min-width:700px){.item{flex-direction:row;align-items:center}.it-t{width:auto;flex:1}.item .tog{width:auto}.item .tog button{flex:none;padding:10px 18px}}
+</style>
+<style>
+/* v152 cluster cell symmetry: Lohamei, one fixed חסר+pencil row (like Yagur v151, no v149 compacting) */
+@media (min-width:600px){
+.dist table{table-layout:fixed;width:100%;min-width:1020px}
+.dist th{white-space:normal;line-height:1.15;overflow:hidden}
+.dist .pn{width:150px;min-width:150px;max-width:150px}
+.dist .tc{width:88px;min-width:88px;max-width:88px}
+.cell{display:grid;grid-template-columns:minmax(0,1fr) 28px;gap:3px;width:100%;align-items:stretch}
+.cell button{min-width:0}
+.cell .cok{grid-column:1/-1}
+.cell .cno{padding:0 2px;white-space:nowrap;overflow:hidden}
+.cell .ced{width:28px;min-width:28px;padding:0}
+.cell .nil{grid-column:1/-1}
+}
 </style>
 <script>setTimeout(function(){var r=document.getElementById("root");if(r&&r.textContent.indexOf("טוען")>-1){r.innerHTML='<div style="padding:40px 20px;text-align:center;font-family:sans-serif"><p>הטעינה נתקעה. נסו לרענן, ואם פתחתם מוואטסאפ נסו לפתוח בדפדפן.</p><button onclick="location.reload()" style="padding:12px 28px;font-size:17px;border-radius:10px;border:0;background:#14532d;color:#fff">רענון</button></div>'}},9000);</script></body></html>
